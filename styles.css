@@ -1,0 +1,126 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+    width: 450px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    text-align: center;
+    background: #3B82F6;
+    color: #111827;
+    border: 6px inset #93C5FD;
+    border-width: 8px;
+    border-radius: 10px;
+
+    /*
+    Challenge:
+    Find a color palette you like on Coolors.co
+    and use it in your business card.
+     */
+}
+
+.info {
+    padding-left: 40px;
+}
+
+.text-shadow:hover {
+    box-shadow: 0 0 10px #3B82F6, 0 0 20px #3B82F6;
+}
+
+.profile-frame {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  border-radius: 18px;
+  overflow: hidden;
+  display: inline-block;
+  background: #0f172a;
+}
+
+.profile-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: 18px;
+}
+
+.edge-sweep {
+  position: absolute;
+  inset: 0;
+  border-radius: 18px;
+  pointer-events: none;
+}
+
+.edge-sweep::before {
+  content: "";
+  position: absolute;
+  width: 45%;
+  height: 180%;
+  top: -40%;
+  left: -60%;
+  background: linear-gradient(
+    180deg,
+    transparent 0%,
+    rgba(59, 130, 246, 0.0) 20%,
+    rgba(59, 130, 246, 0.95) 50%,
+    rgba(147, 197, 253, 0.7) 60%,
+    rgba(59, 130, 246, 0.0) 80%,
+    transparent 100%
+  );
+  transform: rotate(25deg);
+  filter: blur(6px);
+  animation: sweepAround 2.8s linear infinite;
+}
+
+.profile-frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border: 2px solid rgba(147, 197, 253, 0.45);
+  border-radius: 18px;
+  box-shadow: 0 0 12px rgba(59, 130, 246, 0.25);
+  pointer-events: none;
+}
+
+@keyframes sweepAround {
+  0% {
+    left: -60%;
+    top: -40%;
+  }
+  100% {
+    left: 115%;
+    top: -10%;
+  }
+}
+
+
+/*
+Stretch goals:
+Find other ways you can personalize 
+the design of your business card, e.g.:
+- change the border(s) x
+- add border radius x
+- shuffle the layout
+- shadows        🤯 
+- hover effects  🤯🤯 x 
+- animations     🤯🤯🤯
+*/
+
+/*
+Final challenge:
+Download the code to your local computer and place it
+in a folder called "business-card"
+*/
